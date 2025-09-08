@@ -1,0 +1,82 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 4em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Make all product cards the same height */
+.ui.link.cards .card {
+  height: 350px; /* Adjust as needed */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Make all image containers the same height and center the image */
+.ui.link.cards .card .image {
+  height: 180px; /* Adjust as needed */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Make images fit inside the container without stretching */
+.ui.link.cards .card .image img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.ui.menu .header-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 20px 0 10px 0;
+  color: #222;
+}
+
+.ui.fixed.menu+.ui.grid {
+    padding-top: 5.75rem;
+}
+
+.ui.grid>.row>.column>img, .ui.grid>.row>img {
+    max-width: 60%;
+}
